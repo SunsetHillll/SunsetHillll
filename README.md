@@ -39,8 +39,10 @@
 
 | 案例 | 类型 | 看点 |
 |---|---|---|
-| [PM / Growth Toolkit](https://github.com/SunsetHillll/pm-growth-toolkit) | 方法论工具化 / 0→1 | 把产品与增长方法论做成可运行工具箱：方案生成器、增长测算、Obsidian 同步、面试辅助；零依赖、知识库可配置 |
+| [BBTI 人格测试 · 48 小时 0→1](https://github.com/SunsetHillll/bbti-0to1-case) | 0→1 独立交付 / 增长验证 | 15 维向量匹配算法，48 小时上线，首日 1 万 UV、约 20.9 万请求，跑通内容+社群+线下转化 |
+| [手账个人 IP · 内容渠道增长](https://github.com/SunsetHillll/handbook-ip-growth-case) | 内容 IP / 渠道增长 | 3 个月搭建 IP 与商业化路径，11 万+传播、自媒体 16 万+赞、6000+ 粉丝 |
 | [送礼决策服务 · 商业模式与冷启动](https://github.com/SunsetHillll/gift-decision-growth-case) | 商业模式 / 增长策略 | 不做 APP、先 B 端现金流的决策外包服务；6 种收入组合 + 90 天冷启动 + KPI 体系 |
+| [PM / Growth Toolkit](https://github.com/SunsetHillll/pm-growth-toolkit) | 方法论工具化 / 0→1 | 把产品与增长方法论做成可运行工具箱：方案生成器、增长测算、Obsidian 同步、面试辅助；零依赖、知识库可配置 |
 
 ## 我的产品 / 经营思考方式
 
