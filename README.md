@@ -40,7 +40,14 @@
 | 案例 | 类型 | 看点 |
 |---|---|---|
 | [送礼决策服务 · 商业模式与冷启动](https://github.com/SunsetHillll/gift-decision-growth-case) | 商业模式 / 增长策略 | 不做 APP、先 B 端现金流的决策外包服务；6 种收入组合 + 90 天冷启动 + KPI 体系 |
-| [PM / Growth Toolkit](https://github.com/SunsetHillll/pm-growth-toolkit) | 方法论工具化 / 0→1 | 把产品与增长方法论做成可运行工具箱：方案生成器、增长测算、Obsidian 同步、面试辅助；零依赖、知识库可配置 |
+| [PM / Growth Toolkit](https://github.com/SunsetHillll/pm-growth-toolkit) | 方法论工具化 / 0→1 | 把产品与增长方法论做成可运行工具箱，零依赖、知识库可配置 |
+
+工具箱内含四个可独立使用的小项目（均见 [projects/](https://github.com/SunsetHillll/pm-growth-toolkit/tree/main/projects)）：
+
+1. **方案生成器**：输入场景，自动产出定位 / 商业模式 / 冷启动 / KPI / 风险完整方案，两套知识库可切换，无需 API key。
+2. **增长测算网页**：LTV/CAC、AARRR 漏斗、冷启动 ROI、盈亏平衡、ICE 实验优先级，实时计算，打开即用。
+3. **Obsidian 同步**：按板块读取笔记 → 加 frontmatter → 生成作品集索引，默认只本地预览。
+4. **面试辅助**：7 类 26 题抽题、七步案例拆解框架、STAR 复盘，离线可用，可选 AI 点评。
 
 ## 我的产品 / 经营思考方式
 
